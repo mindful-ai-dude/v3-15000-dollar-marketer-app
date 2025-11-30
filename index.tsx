@@ -1,0 +1,1 @@
+// This file is unused and has been deprecated. Please use src/main.tsx as the entry point.
